@@ -124,6 +124,12 @@ Ratified 2026-12-01: Tier II by Kannan ("broad"); the Tier I wording by the Chan
 
 ---
 
+## 2026-12-24 — Advisor answers carry provenance
+
+**Decision:** MCP project recommendations include commit links to the routing code and project catalog in the Context Stack GitHub organisation. The suggested first read has its own pinned link. The web advisor records the exact revisions of the public documents it used.
+
+---
+
 ## Cross-Project Anti-Decisions (Standing)
 
 These are permanent constraints across all three projects:
