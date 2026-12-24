@@ -4,6 +4,12 @@ Control plane for the Context Stack: canonical terminology, locked decisions, th
 
 Current release: **Core 1.0.0** ([`core/1.0.0.yaml`](core/1.0.0.yaml)). Individual project versions are listed below.
 
+## Repository home
+
+Context Stack's canonical home is github.com/context-stack-org (since 24 Dec 2026). Earlier copies at github.com/kannanokannan are frozen at 5 Dec 2026 and no longer maintained.
+
+See the [24 Dec 2026 decision](DECISIONS.md#2026-12-24--repository-home-moved).
+
 ## The Problem
 
 Modern AI systems let interpretation, decision-making, and execution share one trust boundary. That lets probabilistic systems directly own deterministic consequences — the root cause of prompt injection, unsafe automation, context contamination, and authority confusion.
