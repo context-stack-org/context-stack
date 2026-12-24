@@ -24,7 +24,7 @@ For a specification document:
 
 When a change could be read as either breaking or additive, it is breaking.
 
-**Below 1.0, nothing is promised.** A `0.x` document may change incompatibly at any minor version. Every specification document in the stack is `0.x` today.
+**Below 1.0, nothing is promised.** A `0.x` document may change incompatibly at any minor version. Components below 1.0.0, including Sthala and Griha, are pre-stable and may change incompatibly in any release, while 1.x specifications such as ContextOps 1.0.0 and ContextBoundary 1.1.0 follow normal semantic versioning.
 
 ## 3. Core releases
 
