@@ -16,14 +16,14 @@ Use this file when deciding where a change belongs.
 
 | Local folder | GitHub repo | Role |
 |--------------|-------------|------|
-| `context-stack` | `github.com/kannanokannan/context-stack` | Canonical terminology, locked decisions, stack management |
-| `ContextOps` | `github.com/kannanokannan/ContextOps` | Enterprise AI context governance framework |
-| `ContextBoundary` | `github.com/kannanokannan/ContextBoundary` | AI data egress governance specification |
-| `contextboundary-gw` | `github.com/kannanokannan/contextboundary-gw` | ContextBoundary reference gateway and conformance suite |
-| `Sthala` | `github.com/kannanokannan/Sthala` | Governed AI runtime placement reference framework |
-| `Griha` | `github.com/kannanokannan/Griha` | Reference implementation: worked example for home and edge |
-| `kannanokannan.github.io` | `github.com/kannanokannan/kannanokannan.github.io` | Public website at `context-stack.org` |
-| `context-stack-mcp` | `github.com/kannanokannan/context-stack-mcp` | MCP endpoint for assistant-facing access |
+| `context-stack` | `github.com/context-stack-org/context-stack` | Canonical terminology, locked decisions, stack management |
+| `ContextOps` | `github.com/context-stack-org/ContextOps` | Enterprise AI context governance framework |
+| `ContextBoundary` | `github.com/context-stack-org/ContextBoundary` | AI data egress governance specification |
+| `contextboundary-gw` | `github.com/context-stack-org/contextboundary-gw` | ContextBoundary reference gateway and conformance suite |
+| `Sthala` | `github.com/context-stack-org/Sthala` | Governed AI runtime placement reference framework |
+| `Griha` | `github.com/context-stack-org/Griha` | Reference implementation: worked example for home and edge |
+| `website` | `github.com/context-stack-org/website` | Public website at `context-stack.org` |
+| `context-stack-mcp` | `github.com/context-stack-org/context-stack-mcp` | MCP endpoint for assistant-facing access |
 
 ## Ownership Boundaries
 
@@ -127,7 +127,7 @@ Does not belong here:
 - Core governance doctrine
 - Egress tier definitions
 
-### `kannanokannan.github.io`
+### `website`
 
 Belongs here:
 
@@ -167,6 +167,6 @@ If the change defines how one pillar works, use that pillar repo.
 
 If the change is the reference gateway implementation, use `contextboundary-gw`.
 
-If the change explains the stack to the public, use `kannanokannan.github.io`.
+If the change explains the stack to the public, use `website`.
 
 If the change helps assistants use the stack inside workflow, use `context-stack-mcp`.

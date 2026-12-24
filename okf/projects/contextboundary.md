@@ -2,24 +2,24 @@
 type: project
 title: ContextBoundary
 description: "ContextBoundary, the data egress and action governance specification."
-resource: https://github.com/kannanokannan/ContextBoundary
+resource: https://github.com/context-stack-org/ContextBoundary
 sources:
   - id: repo-map
-    resource: https://github.com/kannanokannan/context-stack/blob/main/REPO_MAP.md
+    resource: https://github.com/context-stack-org/context-stack/blob/main/REPO_MAP.md
     title: REPO_MAP.md
-    author: "human:kannanokannan"
+    author: "human:kannan-o-kannan"
   - id: composition
-    resource: https://github.com/kannanokannan/context-stack/blob/main/COMPOSITION.md
+    resource: https://github.com/context-stack-org/context-stack/blob/main/COMPOSITION.md
     title: COMPOSITION.md
-    author: "human:kannanokannan"
+    author: "human:kannan-o-kannan"
   - id: contextboundary-readme
-    resource: https://github.com/kannanokannan/ContextBoundary/blob/main/README.md
+    resource: https://github.com/context-stack-org/ContextBoundary/blob/main/README.md
     title: ContextBoundary README.md
-    author: "human:kannanokannan"
+    author: "human:kannan-o-kannan"
 generated: { by: "chanakya/claude-opus-5-5", at: "2026-11-29T00:00:00Z" }
 status: stable
 stale_after: "2027-05-28T00:00:00Z"
-x-contextops-owner: "human:kannanokannan"
+x-contextops-owner: "human:kannan-o-kannan"
 ---
 
 # ContextBoundary

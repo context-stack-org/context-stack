@@ -113,6 +113,17 @@ Ratified 2026-12-01: Tier II by Kannan ("broad"); the Tier I wording by the Chan
 
 ---
 
+## 2026-12-24 — Repository home moved
+
+**Decision:** The Context Stack repositories are hosted under the organisation `github.com/context-stack-org` (the name `context-stack` was already taken on GitHub).
+- Repository names are unchanged, except the website: `kannanokannan.github.io` → `website`. Core 1.0.0 pins repository names; keeping them keeps every pin valid.
+- The former home `github.com/kannanokannan` is frozen at the 2026-12-05 heads and no longer maintained.
+- Core 1.0.0 (`core/1.0.0.yaml`) is unchanged. Its pins are repository-relative and resolve in the new home as they did in the old one.
+- Live documentation links were rewritten. Historical records (dated entries, changelogs) keep their original links.
+- The site stays at context-stack.org. The Cloudflare Worker name `context-stack-mcp` is unchanged.
+
+---
+
 ## Cross-Project Anti-Decisions (Standing)
 
 These are permanent constraints across all three projects:

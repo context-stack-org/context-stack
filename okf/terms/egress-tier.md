@@ -4,13 +4,13 @@ title: Egress Tier
 description: "Egress Tier: the locked classification of where data may flow."
 sources:
   - id: glossary
-    resource: https://github.com/kannanokannan/context-stack/blob/main/GLOSSARY.md
+    resource: https://github.com/context-stack-org/context-stack/blob/main/GLOSSARY.md
     title: GLOSSARY.md
-    author: "human:kannanokannan"
+    author: "human:kannan-o-kannan"
 generated: { by: "chanakya/claude-opus-5-5", at: "2026-12-01T00:00:00Z" }
 status: stable
 stale_after: "2027-11-28T00:00:00Z"
-x-contextops-owner: "human:kannanokannan"
+x-contextops-owner: "human:kannan-o-kannan"
 ---
 
 # Egress Tier

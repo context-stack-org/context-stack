@@ -25,32 +25,32 @@ jobs:
       # checks read them from disk; the schedule catches drift in any of them.
       - uses: actions/checkout@v4
         with:
-          repository: kannanokannan/ContextOps
+          repository: context-stack-org/ContextOps
           path: ContextOps
       - uses: actions/checkout@v4
         with:
-          repository: kannanokannan/ContextBoundary
+          repository: context-stack-org/ContextBoundary
           path: ContextBoundary
       - uses: actions/checkout@v4
         with:
-          repository: kannanokannan/contextboundary-gw
+          repository: context-stack-org/contextboundary-gw
           path: contextboundary-gw
       - uses: actions/checkout@v4
         with:
-          repository: kannanokannan/Sthala
+          repository: context-stack-org/Sthala
           path: Sthala
       - uses: actions/checkout@v4
         with:
-          repository: kannanokannan/Griha
+          repository: context-stack-org/Griha
           path: Griha
       - uses: actions/checkout@v4
         with:
-          repository: kannanokannan/context-stack-mcp
+          repository: context-stack-org/context-stack-mcp
           path: context-stack-mcp
       - uses: actions/checkout@v4
         with:
-          repository: kannanokannan/kannanokannan.github.io
-          path: kannanokannan.github.io
+          repository: context-stack-org/website
+          path: website
 
       - uses: actions/setup-python@v5
         with:

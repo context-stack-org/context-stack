@@ -42,7 +42,7 @@ For docs, website, README, `llms.txt`, or public guide pages:
 
 ## 4. Website Check
 
-For `kannanokannan.github.io`:
+For `website`:
 
 - Verify local page renders.
 - Verify desktop and mobile layout if visual structure changed.

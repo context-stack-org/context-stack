@@ -14,15 +14,15 @@ The context-stack separates interpretation from authority: intelligence proposes
 
 | Project | Kind | Role | Status |
 |---------|------|------|--------|
-| [ContextOps](https://github.com/kannanokannan/ContextOps) | Specification | Organizational context governance | 1.0.0 |
-| [ContextBoundary](https://github.com/kannanokannan/ContextBoundary) | Specification | Data egress and action governance | 1.1.0 |
-| [contextboundary-gw](https://github.com/kannanokannan/contextboundary-gw) | Reference implementation | Reference gateway and conformance suite | v2.1.1 |
-| [Sthala](https://github.com/kannanokannan/Sthala) | Reference implementation | Governed runtime placement | v0.1 Alpha |
-| [Griha](https://github.com/kannanokannan/Griha) | Reference implementation | Worked example for home and edge; applies Sthala's narrate/compute constraint | Proof of concept |
+| [ContextOps](https://github.com/context-stack-org/ContextOps) | Specification | Organizational context governance | 1.0.0 |
+| [ContextBoundary](https://github.com/context-stack-org/ContextBoundary) | Specification | Data egress and action governance | 1.1.0 |
+| [contextboundary-gw](https://github.com/context-stack-org/contextboundary-gw) | Reference implementation | Reference gateway and conformance suite | v2.1.1 |
+| [Sthala](https://github.com/context-stack-org/Sthala) | Reference implementation | Governed runtime placement | v0.1 Alpha |
+| [Griha](https://github.com/context-stack-org/Griha) | Reference implementation | Worked example for home and edge; applies Sthala's narrate/compute constraint | Proof of concept |
 
 ContextOps and ContextBoundary are the specification layer. contextboundary-gw, Sthala and Griha are reference implementations that apply it. See [COMPOSITION.md](COMPOSITION.md).
 
-All Apache 2.0. All at github.com/kannanokannan.
+All Apache 2.0. All at github.com/context-stack-org.
 
 ## What This Repo Does
 

@@ -4,21 +4,21 @@ title: Context Stack Control Plane
 description: "What the context-stack control plane owns and does not own."
 sources:
   - id: stack-management
-    resource: https://github.com/kannanokannan/context-stack/blob/main/STACK_MANAGEMENT.md
+    resource: https://github.com/context-stack-org/context-stack/blob/main/STACK_MANAGEMENT.md
     title: STACK_MANAGEMENT.md
-    author: "human:kannanokannan"
+    author: "human:kannan-o-kannan"
   - id: repo-map
-    resource: https://github.com/kannanokannan/context-stack/blob/main/REPO_MAP.md
+    resource: https://github.com/context-stack-org/context-stack/blob/main/REPO_MAP.md
     title: REPO_MAP.md
-    author: "human:kannanokannan"
+    author: "human:kannan-o-kannan"
   - id: composition
-    resource: https://github.com/kannanokannan/context-stack/blob/main/COMPOSITION.md
+    resource: https://github.com/context-stack-org/context-stack/blob/main/COMPOSITION.md
     title: COMPOSITION.md
-    author: "human:kannanokannan"
+    author: "human:kannan-o-kannan"
 generated: { by: "chanakya/claude-opus-5-5", at: "2026-11-29T00:00:00Z" }
 status: stable
 stale_after: "2027-05-28T00:00:00Z"
-x-contextops-owner: "human:kannanokannan"
+x-contextops-owner: "human:kannan-o-kannan"
 ---
 
 # Context Stack Control Plane

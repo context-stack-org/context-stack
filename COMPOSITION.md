@@ -32,7 +32,7 @@ Three further repositories are part of the program but are not part of the compo
 |---|---|---|
 | `context-stack` | control plane | Canonical terminology, locked decisions, stack management |
 | `context-stack-mcp` | access path | Assistant-facing MCP endpoint |
-| `kannanokannan.github.io` | publishing surface | Public website at context-stack.org |
+| `website` | publishing surface | Public website at context-stack.org |
 
 Specification and implementation are named separately because they are adopted separately. An organization can adopt ContextBoundary without running the gateway.
 

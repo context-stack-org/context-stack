@@ -12,8 +12,8 @@ This is not a new framework layer or a maturity model. It adds no requirements a
 
 | Pillar | Ladder | Range | Authority |
 |---|---|---|---|
-| ContextOps | Organizational maturity | Levels 1–5 | The [ContextOps repository](https://github.com/kannanokannan/ContextOps) |
-| ContextBoundary | Runtime maturity | Levels 0–5 | [maturity-ladder.md](https://github.com/kannanokannan/ContextBoundary/blob/main/maturity-ladder.md) in the ContextBoundary repository |
+| ContextOps | Organizational maturity | Levels 1–5 | The [ContextOps repository](https://github.com/context-stack-org/ContextOps) |
+| ContextBoundary | Runtime maturity | Levels 0–5 | [maturity-ladder.md](https://github.com/context-stack-org/ContextBoundary/blob/main/maturity-ladder.md) in the ContextBoundary repository |
 | Sthala | Not yet defined | — | Open gap; see below |
 
 Griha is excluded: it is a worked example and defines no maturity ladder of its own. Whether it belongs in a future snapshot is an open decision.

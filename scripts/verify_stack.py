@@ -27,12 +27,12 @@ import urllib.request
 
 import yaml
 
-RAW = "https://raw.githubusercontent.com/kannanokannan"
+RAW = "https://raw.githubusercontent.com/context-stack-org"
 
 SURFACES = {
-    "repositories_html": f"{RAW}/kannanokannan.github.io/main/repositories.html",
+    "repositories_html": f"{RAW}/website/main/repositories.html",
     "mcp_projects": f"{RAW}/context-stack-mcp/main/src/stack-catalog.js",
-    "index_html": f"{RAW}/kannanokannan.github.io/main/index.html",
+    "index_html": f"{RAW}/website/main/index.html",
 }
 
 passed = []
@@ -149,7 +149,7 @@ for name, url in SURFACES.items():
 
 if not offline:
     html = fetched["repositories_html"]
-    found = sorted(set(re.findall(r"github\.com/kannanokannan/([A-Za-z0-9._-]+)", html)))
+    found = sorted(set(re.findall(r"github\.com/context-stack-org/([A-Za-z0-9._-]+)", html)))
     want = sorted(expected("repositories_html"))
     if found == want:
         ok("G5 repositories.html lists exactly the manifest set (%d)" % len(want))

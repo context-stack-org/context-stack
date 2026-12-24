@@ -4,13 +4,13 @@ title: Authority Over Action
 description: "Why authority over agent action, not agent capability, is the scarce resource in AI-assisted delivery."
 sources:
   - id: agent-authority
-    resource: https://github.com/kannanokannan/ContextOps/blob/main/agent-authority.md
+    resource: https://github.com/context-stack-org/ContextOps/blob/main/agent-authority.md
     title: ContextOps agent-authority.md
-    author: "human:kannanokannan"
+    author: "human:kannan-o-kannan"
 generated: { by: "chanakya/claude-opus-5-5", at: "2026-11-28T00:00:00Z" }
 status: stable
 stale_after: "2027-11-28T00:00:00Z"
-x-contextops-owner: "human:kannanokannan"
+x-contextops-owner: "human:kannan-o-kannan"
 ---
 
 # Authority Over Action

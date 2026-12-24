@@ -20,61 +20,61 @@
 
 version: 1
 updated: 2026-09-26
-owner: https://github.com/kannanokannan
+owner: https://github.com/context-stack-org
 
 repositories:
   - id: context-stack
     name: context-stack
-    repo: https://github.com/kannanokannan/context-stack
+    repo: https://github.com/context-stack-org/context-stack
     role: Canonical terminology, locked decisions, stack management
     license: Apache-2.0
     surfaces: [repo_map, repositories_html, mcp_projects]
 
   - id: ContextOps
     name: ContextOps
-    repo: https://github.com/kannanokannan/ContextOps
+    repo: https://github.com/context-stack-org/ContextOps
     role: Enterprise AI context governance framework
     license: Apache-2.0
     surfaces: [repo_map, repositories_html, mcp_projects]
 
   - id: ContextBoundary
     name: ContextBoundary
-    repo: https://github.com/kannanokannan/ContextBoundary
+    repo: https://github.com/context-stack-org/ContextBoundary
     role: AI data egress governance specification
     license: Apache-2.0
     surfaces: [repo_map, repositories_html, mcp_projects]
 
   - id: contextboundary-gw
     name: contextboundary-gw
-    repo: https://github.com/kannanokannan/contextboundary-gw
+    repo: https://github.com/context-stack-org/contextboundary-gw
     role: ContextBoundary reference gateway and conformance suite
     license: Apache-2.0
     surfaces: [repo_map, repositories_html]
 
   - id: Sthala
     name: Sthala
-    repo: https://github.com/kannanokannan/Sthala
+    repo: https://github.com/context-stack-org/Sthala
     role: Governed AI runtime placement reference framework
     license: Apache-2.0
     surfaces: [repo_map, repositories_html, mcp_projects]
 
   - id: Griha
     name: Griha
-    repo: https://github.com/kannanokannan/Griha
+    repo: https://github.com/context-stack-org/Griha
     role: Reference implementation - worked example for home and edge
     license: Apache-2.0
     surfaces: [repo_map, repositories_html, mcp_projects]
 
-  - id: kannanokannan.github.io
-    name: kannanokannan.github.io
-    repo: https://github.com/kannanokannan/kannanokannan.github.io
+  - id: website
+    name: website
+    repo: https://github.com/context-stack-org/website
     role: Public website at context-stack.org
     license: Apache-2.0
     surfaces: [repo_map]
 
   - id: context-stack-mcp
     name: context-stack-mcp
-    repo: https://github.com/kannanokannan/context-stack-mcp
+    repo: https://github.com/context-stack-org/context-stack-mcp
     role: MCP endpoint for assistant-facing access
     license: Apache-2.0
     surfaces: [repo_map, repositories_html]
@@ -140,7 +140,7 @@ composition:
     context-stack-mcp:
       kind: access-path
       role: Assistant-facing MCP endpoint
-    kannanokannan.github.io:
+    website:
       kind: publishing-surface
       role: Public website at context-stack.org
 
@@ -152,8 +152,8 @@ composition:
     - context-stack/GLOSSARY.md
     - context-stack/llms.txt
     - context-stack-mcp/src/stack-catalog.js
-    - kannanokannan.github.io/index.html
-    - kannanokannan.github.io/repositories.html
+    - website/index.html
+    - website/repositories.html
 
   # X3 regression: a line in any repository that matches a retired pattern, or
   # mentions the shape (a paraphrase marker) without the canonical sentence, fails
@@ -220,7 +220,7 @@ composition:
     path: DECISIONS.md
     line: '- None of the three projects is a SaaS product'
     why: standing anti-decisions; read via the 2026-09-15 entry
-  - repo: kannanokannan.github.io
+  - repo: website
     path: index.html
     line: <p>The stack now states what it is. ContextOps and ContextBoundary are the specification; the reference gateway, Sthala and Griha are implementations that apply it. The canonical glossary and this homepage had disagreed for months — three projects in one place, four in the other — and two outside reviewers read the four. The definition is now recorded as data alongside the repository map and checked on every run, so the surfaces cannot drift apart again without the check failing.</p>
     why: dated news item, 2026-09-16; history is not rewritten
