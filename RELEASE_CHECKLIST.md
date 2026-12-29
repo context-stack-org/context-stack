@@ -86,3 +86,5 @@ After push:
 - Confirm remote branch updated.
 - For website/MCP, verify live endpoint.
 - Update `<workspace-root>\STACK_WORKBOARD.local.md` if the active state changed.
+
+- After a gateway or ContextBoundary release, update the version in this repository's README, its `llms.txt`, and the MCP catalog.

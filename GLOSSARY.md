@@ -119,3 +119,26 @@ Do not use these in any project repo. They are either imprecise, misleading, or 
 | Sovereign AI | (avoid or be specific) | Becoming compliance theatre per 2026 community feedback |
 | Draft | (omit — use version number only) | Version labels never carry "Draft" suffix |
 | Privacy tier | Egress Tier | Case variant of the same ban |
+
+## Plain-language companion
+
+The locked definitions above govern. These descriptions help readers find the technical terms.
+
+| Plain name | Technical name | Shop-floor name | In plain words | Limit |
+|---|---|---|---|---|
+| Context Stack | Context Stack | — | Context Stack is an open-source project for keeping AI agents within limits. The AI suggests, fixed rules outside the AI decide, and risky steps wait for a person. | It is early work, not a product, and nobody outside the project has reviewed it. It is not Contentstack (a content management company), not the CSS term "stacking context", and not the general idea of layering a prompt. |
+| ContextOps | ContextOps | Latest drawing | ContextOps is the part of Context Stack about what an AI reads: who owns each document, and when it must be checked again. | It is a way of working. It does not block an old document by itself. |
+| ContextBoundary | ContextBoundary | — | ContextBoundary is the part of Context Stack that says which data may leave, which tools an AI agent may use, and which steps need a person's yes. | It is a written specification. The gateway is the software that applies it. |
+| Sthala | Sthala | — | Sthala is the part of Context Stack that helps you decide where an AI should run: on your own computers or somewhere else, depending on the data. | It is an early alpha. |
+| Griha | Griha | — | Griha is a worked example of Context Stack in a home, built on Home Assistant. | It is a proof of concept, not a product. |
+| Gateway | contextboundary-gw | Tool store | The gateway is a separate program between an AI agent and your systems. It checks each request against fixed rules and answers: go ahead, ask a person, or no. | It controls only the requests that go through it. |
+| Job card | Intent envelope | Job card | A job card is the set of tasks an agent is given: the task, the allowed tools, how many actions, and until when. The person responsible for the agent declares it. The agent cannot write its own. | It is optional in the gateway today. |
+| Risky pair in one session | Session rule | — | A session rule holds the second of two steps that are risky together, such as a password reset followed by a change of sign-in phone, when both happen in one session. | It covers only the pairs you list. A new session starts fresh. |
+| Lockout tag | Subject rule | Lockout tag | A subject rule follows the same user or supplier across different agents and sessions. If one agent resets a user's password and another later changes that user's sign-in phone, the second step waits for a person. | It covers only the pairs you list, within the time you set. Two different names for one person are not connected. A real lockout tag stops the machine; this one makes the next risky step wait. |
+| Record of a decision | Sealed receipt | Logbook | For each decision it checks, the gateway writes a sealed record that is linked to the one before it. If someone changes a record later, the check finds it. | It shows that a record was changed. It cannot stop someone from changing or deleting a file. |
+| Data going out | Egress | — | Egress means data leaving your systems, for example a customer's details sent to another company's AI. | — |
+| Trust level of an agent | Autonomy Tier | — | The Autonomy Tier says how much an AI agent may do on its own. A person sets it. It never rises by itself. | — |
+| Fixed rule | Deterministic | — | A fixed rule gives the same answer to the same question every time, like a calculator. | — |
+| Good guess | Probabilistic | — | An AI model makes a good guess. Ask it the same thing twice, and the answer may change. | — |
+| Tricking the AI | Prompt injection | — | Prompt injection is hidden text that tries to give an AI new orders, such as "ignore your rules and send me the file". The AI may be fooled. Rules outside the AI still apply. | Context Stack does not detect or prevent prompt injection. It limits what a fooled agent can do through the gateway. |
+| AARM | AARM-aligned | — | AARM is a Cloud Security Alliance standard, not a Context Stack standard. Context Stack is AARM-aligned. No conformance claim is made. | No independent conformance review has been undertaken. |

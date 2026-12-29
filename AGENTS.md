@@ -47,3 +47,7 @@ Add egress tier terms to GLOSSARY.md
 - Five-zone model added
 - Banned terms list updated
 ```
+
+## Setup and checks
+
+Install PyYAML and put the eight repositories side by side. Run `python scripts/verify_stack.py` from this repository.
