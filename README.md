@@ -21,8 +21,8 @@ The context-stack separates interpretation from authority: intelligence proposes
 | Project | Kind | Role | Status |
 |---------|------|------|--------|
 | [ContextOps](https://github.com/context-stack-org/ContextOps) | Specification | Organizational context governance | 1.0.0 |
-| [ContextBoundary](https://github.com/context-stack-org/ContextBoundary) | Specification | Data egress and action governance | 1.1.0 |
-| [contextboundary-gw](https://github.com/context-stack-org/contextboundary-gw) | Reference implementation | Reference gateway and conformance suite | v2.1.1 |
+| [ContextBoundary](https://github.com/context-stack-org/ContextBoundary) | Specification | Data egress and action governance | 1.5.0 |
+| [contextboundary-gw](https://github.com/context-stack-org/contextboundary-gw) | Reference implementation | Reference gateway and conformance suite | v2.5.0 |
 | [Sthala](https://github.com/context-stack-org/Sthala) | Reference implementation | Governed runtime placement | v0.1 Alpha |
 | [Griha](https://github.com/context-stack-org/Griha) | Reference implementation | Worked example for home and edge; applies Sthala's narrate/compute constraint | Proof of concept |
 

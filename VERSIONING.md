@@ -24,7 +24,7 @@ For a specification document:
 
 When a change could be read as either breaking or additive, it is breaking.
 
-**Below 1.0, nothing is promised.** A `0.x` document may change incompatibly at any minor version. Components below 1.0.0, including Sthala and Griha, are pre-stable and may change incompatibly in any release, while 1.x specifications such as ContextOps 1.0.0 and ContextBoundary 1.1.0 follow normal semantic versioning.
+**Below 1.0, nothing is promised.** A `0.x` document may change incompatibly at any minor version. Components below 1.0.0, including Sthala and Griha, are pre-stable and may change incompatibly in any release, while 1.x specifications such as ContextOps and ContextBoundary follow normal semantic versioning.
 
 ## 3. Core releases
 
@@ -66,7 +66,9 @@ Named so that silence is not read as coverage:
 - A `0.x` document carries no stability promise.
 - Nothing carries a production-readiness or adoption claim by virtue of its version.
 
-## 6. Version stories in use today
+## 6. Version references at the Core 1.0.0 cut
+
+Current project releases: [ContextBoundary 1.5.0](https://github.com/context-stack-org/ContextBoundary/tree/v1.5.0) and [reference gateway v2.5.0](https://github.com/context-stack-org/contextboundary-gw/tree/v2.5.0).
 
 Reconciled 2026-12-05, when Core 1.0.0 was cut:
 
