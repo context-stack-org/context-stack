@@ -87,4 +87,5 @@ After push:
 - For website/MCP, verify live endpoint.
 - Update `<workspace-root>\STACK_WORKBOARD.local.md` if the active state changed.
 
-- After a gateway or ContextBoundary release, update the version in this repository's README, its `llms.txt`, and the MCP catalog.
+- After a gateway or ContextBoundary release, update the version in this repository's README, its `llms.txt`, and the MCP catalog. Also update the website's `llms.txt` and the current versions line above the Home page updates.
+- On every repository release, update its README version and release date within the first 15 lines from its own tag or release record. Keep the official organization home and the website's `llms.txt` link on that line. For repositories without a release, state their current status until the first release.
