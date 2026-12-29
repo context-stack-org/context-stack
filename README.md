@@ -1,5 +1,7 @@
 # context-stack
 
+Current version: [Core 1.0.0](https://github.com/context-stack-org/context-stack/releases/tag/core-v1.0.0), released 5 Dec 2026. Official home: https://github.com/context-stack-org. Latest versions of all parts: https://context-stack.org/llms.txt
+
 Control plane for the Context Stack: canonical terminology, locked decisions, the composition, and stack management.
 
 Current release: **Core 1.0.0** ([`core/1.0.0.yaml`](core/1.0.0.yaml)). Individual project versions are listed below.
