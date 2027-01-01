@@ -25,8 +25,8 @@ This is the unifying principle across all projects. LLMs interpret and narrate. 
 ## The Stack
 
 - [ContextOps](https://github.com/context-stack-org/ContextOps): How an organisation governs its AI context — specification. Status: 1.0.0.
-- [ContextBoundary](https://github.com/context-stack-org/ContextBoundary): Where data is allowed to flow — specification. Status: 1.5.0.
-- [contextboundary-gw](https://github.com/context-stack-org/contextboundary-gw): Reference gateway and conformance suite for ContextBoundary. Status: v2.5.0.
+- [ContextBoundary](https://github.com/context-stack-org/ContextBoundary): Where data is allowed to flow — specification. Status: 1.6.0.
+- [contextboundary-gw](https://github.com/context-stack-org/contextboundary-gw): Reference gateway and conformance suite for ContextBoundary. Status: v2.6.0.
 - [Sthala](https://github.com/context-stack-org/Sthala): Governed runtime placement — reference implementation. Status: v0.1 Alpha.
 - [Griha](https://github.com/context-stack-org/Griha): Worked example for home and edge — reference implementation. Status: Proof of concept.
 

@@ -68,7 +68,7 @@ Named so that silence is not read as coverage:
 
 ## 6. Version references at the Core 1.0.0 cut
 
-Current project releases: [ContextBoundary 1.5.0](https://github.com/context-stack-org/ContextBoundary/tree/v1.5.0) and [reference gateway v2.5.0](https://github.com/context-stack-org/contextboundary-gw/tree/v2.5.0).
+Current project releases: [ContextBoundary 1.6.0](https://github.com/context-stack-org/ContextBoundary/tree/v1.6.0) and [reference gateway v2.6.0](https://github.com/context-stack-org/contextboundary-gw/tree/v2.6.0).
 
 Reconciled 2026-12-05, when Core 1.0.0 was cut:
 
